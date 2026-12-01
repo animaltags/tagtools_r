@@ -109,7 +109,8 @@ add_nc <- function(file, D, vname) {
         units = "",
         dim = dims,
         missval = NULL,
-        longname = ""
+        longname = "",
+        prec = "double"
       )
       if (!file.exists(file)) {
       # if the file doesn't exist create it
